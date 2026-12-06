@@ -3,7 +3,8 @@
     "HOME": "Home",
     "USERS": "Users",
     "POSTS": "Posts",
-    "PRODUCTS": "Products"
+    "PRODUCTS": "Products",
+    "RECIPES": "Recipes"
   },
   "HEADER": {
     "CONSULTATION_BUTTON": "Consultation",
@@ -279,5 +280,16 @@
     "TOTAL": "Total",
     "EMPTY_TITLE": "Your cart is empty",
     "TO_CATALOG": "Go to catalog"
+  },
+  "RECIPES_PAGE": {
+  "TITLE": "Recipes",
+  "RELOAD": "Reload recipes",
+  "LOADING": "Loading...",
+  "CARD": {
+    "CUISINE": "Cuisine",
+    "COOKING_TIME": "Cooking time",
+    "RATING": "Rating",
+    "MINUTES": "min"
   }
+}
 }

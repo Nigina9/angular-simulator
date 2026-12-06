@@ -3,7 +3,8 @@
     "HOME": "首页",
     "USERS": "用户",
     "POSTS": "帖子",
-    "PRODUCTS": "产品中心"
+    "PRODUCTS": "产品中心",
+    "RECIPES": "食谱"
   },
   "HEADER": {
     "CONSULTATION_BUTTON": "咨询",
@@ -279,5 +280,17 @@
     "TOTAL": "总计",
     "EMPTY_TITLE": "购物车是空的",
     "TO_CATALOG": "去逛逛"
+  },
+  "RECIPES_PAGE": {
+  "TITLE": "食谱",
+  "RELOAD": "刷新食谱",
+  "LOADING": "加载中...",
+  "CARD": {
+    "CUISINE": "菜系",
+    "COOKING_TIME": "烹饪时间",
+    "RATING": "评分",
+    "MINUTES": "分钟"
   }
+}
+
 }

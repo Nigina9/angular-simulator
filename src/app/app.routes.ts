@@ -45,6 +45,10 @@ export const routes: Routes = [
         path: 'cart',
         loadComponent: () => import('./features/cart/cart/cart.component').then((c) => c.CartComponent)
       },
+      {
+        path: 'recipes',
+        loadComponent: () => import('./features/recipes/recipes/recipes.component').then((c) => c.RecipesComponent)
+      },
     ]
   },
   {

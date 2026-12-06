@@ -18,6 +18,10 @@ import { applicationConfiguration } from './core/configuration.token';
 import { provideTranslateService } from '@ngx-translate/core';
 import { provideTranslateHttpLoader } from '@ngx-translate/http-loader';
 import { LanguageService } from './core/services/language.service';
+import { provideStore } from '@ngrx/store';
+import { recipesReducer } from './features/recipes/state/recipes.reducer';
+import { provideEffects } from '@ngrx/effects';
+import { RecipesEffects } from './features/recipes/state/recipes.effects';
 
 type ThemePresetType = typeof Aura | typeof Lara | typeof Nora;
 
@@ -37,7 +41,9 @@ const initThemePreset = (): ThemePresetType => {
 
 export const appConfig: ApplicationConfig = {
   providers: [
-    provideBrowserGlobalErrorListeners(),
+  provideBrowserGlobalErrorListeners(),
+  provideStore({ recipes: recipesReducer }),
+  provideEffects(RecipesEffects),
     provideRouter(routes),
     provideZoneChangeDetection(),
     provideHttpClient(withInterceptors([loggingInterceptor, errorInterceptor, authInterceptor])),

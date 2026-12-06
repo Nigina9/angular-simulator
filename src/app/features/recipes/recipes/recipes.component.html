@@ -1,0 +1,33 @@
+<div class="recipes">
+  <div class="recipes__header">
+    <h2 class="recipes__title">{{ 'RECIPES_PAGE.TITLE' | translate }}</h2>
+    <button class="button" id="reload-recipes" (click)="reloadRecipes()">{{ 'RECIPES_PAGE.RELOAD' | translate }}</button>
+  </div>
+
+  @if (loading$ | async) {
+    <p class="recipes__loading">{{ 'RECIPES_PAGE.LOADING' | translate }}</p>
+  }
+
+  @if (error$ | async; as error) {
+    <p class="recipes__error">{{ error }}</p>
+  }
+
+  <ul class="recipes__list">
+    @for (recipe of recipes$ | async; track recipe.id) {
+      <li class="recipe-card">
+        <h3 class="recipe-card__name">{{ recipe.name }}</h3>
+        <p class="recipe-card__info">
+          {{ 'RECIPES_PAGE.CARD.CUISINE' | translate }}: {{ recipe.cuisine }}
+        </p>
+        <p class="recipe-card__info">
+          {{ 'RECIPES_PAGE.CARD.COOKING_TIME' | translate }}:
+          {{ recipe.prepTimeMinutes + recipe.cookTimeMinutes }}
+          {{ 'RECIPES_PAGE.CARD.MINUTES' | translate }}
+        </p>
+        <p class="recipe-card__info">
+          {{ 'RECIPES_PAGE.CARD.RATING' | translate }}: {{ recipe.rating }}
+        </p>
+      </li>
+    }
+  </ul>
+</div>

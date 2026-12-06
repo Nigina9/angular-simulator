@@ -1,5 +1,6 @@
-import { Component } from '@angular/core';
+import { Component, effect, inject, signal, computed } from '@angular/core';
 import { ChildComponent } from '../child/child.component';
+import { LocalStorageService } from '../../core/services/local-storage.service';
 
 @Component({
   selector: 'app-parent',
@@ -8,6 +9,8 @@ import { ChildComponent } from '../child/child.component';
   styleUrl: './parent.component.scss',
 })
 export class ParentComponent {
+
+  localStorage = inject(LocalStorageService);
 
   user = {
     name: 'Alex',
@@ -20,5 +23,9 @@ export class ParentComponent {
       name: 'Eugene'
     }
   }
+
+  users = signal<string[]>([]);
+  isEmpty = computed(() => this.users().length === 0);
+
 
 }
