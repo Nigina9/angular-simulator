@@ -3,7 +3,8 @@
     "HOME": "Главная",
     "USERS": "Пользователи",
     "POSTS": "Посты",
-    "PRODUCTS": "Продукты"
+    "PRODUCTS": "Продукты",
+    "RECIPES": "Рецепты"
   },
   "HEADER": {
     "CONSULTATION_BUTTON": "Консультация",
@@ -279,5 +280,16 @@
     "TOTAL": "Итого",
     "EMPTY_TITLE": "Корзина пуста",
     "TO_CATALOG": "К каталогу"
+  },
+  "RECIPES_PAGE": {
+  "TITLE": "Рецепты",
+  "RELOAD": "Обновить рецепты",
+  "LOADING": "Загрузка...",
+  "CARD": {
+    "CUISINE": "Кухня",
+    "COOKING_TIME": "Время приготовления",
+    "RATING": "Рейтинг",
+    "MINUTES": "мин"
   }
+}
 }

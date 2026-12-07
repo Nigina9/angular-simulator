@@ -34,3 +34,4 @@
      (11) AppConfig = > njectionToken, useValue, это конфигурация приложения;
      (12) CurrencyFormatter => InjectionToken, useValue, потому что это готовые числа, формат ;
      (13) AnalyticsService => useFactory, потому что сервис должен создаваться только если анаоитика включена. ;
+                                                                                                                                     

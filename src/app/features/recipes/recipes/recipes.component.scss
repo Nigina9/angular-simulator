@@ -1,0 +1,49 @@
+.recipes {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px;
+
+  &__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+  }
+
+  &__title {
+    margin: 0;
+  }
+
+  &__loading {
+    color: #6b7280;
+  }
+
+  &__error {
+    color: #dc2626;
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 16px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+  }
+}
+
+.recipe-card {
+  padding: 16px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background-color: #fff;
+
+  &__name {
+    margin: 0 0 8px;
+  }
+
+  &__info {
+    margin: 4px 0;
+    color: #4b5563;
+  }
+}
