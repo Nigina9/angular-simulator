@@ -1,0 +1,73 @@
+<div class="quotes">
+  <h2 class="quotes__title">{{ 'QUOTES_PAGE.TITLE' | translate }}</h2>
+
+  <div class="quotes__stats">
+    <span>{{ 'QUOTES_PAGE.FAVORITES' | translate }}: {{ store.favoritesCount() }}</span>
+    <span>{{ 'QUOTES_PAGE.AUTHORS' | translate }}: {{ store.authorsCount() }}</span>
+  </div>
+
+  <div class="quotes__toolbar">
+    <div class="quotes__filter">
+      <button
+        class="quotes__filter-btn"
+        [class.quotes__filter-btn--active]="store.filter() === QuotesFilter.ALL"
+        (click)="store.setFilter(QuotesFilter.ALL)">
+        {{ 'QUOTES_PAGE.FILTER_ALL' | translate }}
+      </button>
+      <button
+        class="quotes__filter-btn"
+        [class.quotes__filter-btn--active]="store.filter() === QuotesFilter.FAVORITES"
+        (click)="store.setFilter(QuotesFilter.FAVORITES)">
+        {{ 'QUOTES_PAGE.FILTER_FAVORITES' | translate }}
+      </button>
+    </div>
+
+    <button class="quotes__random-btn" (click)="store.showRandomQuote()">
+      {{ 'QUOTES_PAGE.RANDOM_BUTTON' | translate }}
+    </button>
+  </div>
+
+  @if (store.randomQuote(); as random) {
+    <div class="random-quote">
+      <h3 class="random-quote__title">{{ 'QUOTES_PAGE.RANDOM_QUOTE' | translate }}</h3>
+      <p class="random-quote__text">"{{ random.quote }}"</p>
+      <p class="random-quote__author">— {{ random.author }}</p>
+    </div>
+  }
+
+  @if (store.loading()) {
+    <p class="quotes__loading">{{ 'QUOTES_PAGE.LOADING' | translate }}</p>
+  }
+
+  @if (store.error()) {
+    <div class="quotes__error">
+      <p>{{ 'QUOTES_PAGE.ERROR' | translate }}</p>
+      <button class="quotes__retry-btn" (click)="store.loadQuotes()">
+        {{ 'QUOTES_PAGE.RETRY' | translate }}
+      </button>
+    </div>
+  }
+
+  <ul class="quotes__list">
+    @for (quote of store.filteredQuotes(); track quote.id) {
+      <li class="quote-card">
+        <p class="quote-card__text">"{{ quote.quote }}"</p>
+        <p class="quote-card__author">— {{ quote.author }}</p>
+        <button
+          class="quote-card__favorite-btn"
+          [class.quote-card__favorite-btn--active]="store.favoriteIds().has(quote.id)"
+          (click)="store.toggleFavorite(quote)">
+          @if (store.favoriteIds().has(quote.id)) {
+            ★ {{ 'QUOTES_PAGE.REMOVE_FAVORITE' | translate }}
+          } @else {
+            ☆ {{ 'QUOTES_PAGE.ADD_FAVORITE' | translate }}
+          }
+        </button>
+      </li>
+    } @empty {
+      @if (!store.loading() && !store.error()) {
+        <p class="quotes__empty">{{ 'QUOTES_PAGE.EMPTY' | translate }}</p>
+      }
+    }
+  </ul>
+</div>

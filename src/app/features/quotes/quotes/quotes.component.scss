@@ -1,0 +1,137 @@
+.quotes {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px;
+
+  &__title {
+    margin: 0 0 16px;
+  }
+
+  &__stats {
+    display: flex;
+    gap: 24px;
+    padding: 12px 16px;
+    margin-bottom: 16px;
+    border-radius: 8px;
+    background-color: #f3f4f6;
+    font-weight: 600;
+  }
+
+  &__toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+  }
+
+  &__filter {
+    display: flex;
+    gap: 8px;
+  }
+
+  &__filter-btn,
+  &__random-btn,
+  &__retry-btn {
+    padding: 8px 16px;
+    border: 1px solid #3b82f6;
+    border-radius: 6px;
+    background-color: #fff;
+    color: #3b82f6;
+    cursor: pointer;
+
+    &:hover {
+      background-color: #eff6ff;
+    }
+  }
+
+  &__filter-btn--active {
+    background-color: #3b82f6;
+    color: #fff;
+
+    &:hover {
+      background-color: #2563eb;
+    }
+  }
+
+  &__loading {
+    color: #6b7280;
+  }
+
+  &__error {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    color: #dc2626;
+  }
+
+  &__empty {
+    color: #6b7280;
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 16px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+  }
+}
+
+.random-quote {
+  padding: 16px 20px;
+  margin-bottom: 20px;
+  border: 2px solid #3b82f6;
+  border-radius: 8px;
+  background-color: #eff6ff;
+
+  &__title {
+    margin: 0 0 8px;
+  }
+
+  &__text {
+    margin: 0 0 8px;
+    font-style: italic;
+  }
+
+  &__author {
+    margin: 0;
+    font-weight: 600;
+  }
+}
+
+.quote-card {
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background-color: #fff;
+
+  &__text {
+    margin: 0 0 8px;
+    font-style: italic;
+  }
+
+  &__author {
+    margin: 0 0 12px;
+    color: #4b5563;
+    font-weight: 600;
+  }
+
+  &__favorite-btn {
+    align-self: flex-start;
+    margin-top: auto;
+    padding: 6px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    background-color: #fff;
+    cursor: pointer;
+
+    &--active {
+      border-color: #f59e0b;
+      background-color: #fffbeb;
+      color: #b45309;
+    }
+  }
+}

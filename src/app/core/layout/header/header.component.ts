@@ -65,10 +65,15 @@ export class HeaderComponent implements OnInit {
       navItem: 'NAV.PRODUCTS',
       path: '/products'
     },
-      {
+    {
       id: 4,
       navItem: 'NAV.RECIPES',
       path: '/recipes'
+    },
+    {
+      id: 5,
+      navItem: 'QUOTES_PAGE.TITLE',
+      path: '/quotes'
     }
   ];
 

@@ -291,6 +291,20 @@
     "RATING": "评分",
     "MINUTES": "分钟"
   }
-}
-
+},
+  "QUOTES_PAGE": {
+    "TITLE": "名言",
+    "FAVORITES": "收藏",
+    "AUTHORS": "作者",
+    "FILTER_ALL": "全部",
+    "FILTER_FAVORITES": "收藏",
+    "RANDOM_BUTTON": "随机名言",
+    "RANDOM_QUOTE": "随机名言",
+    "ADD_FAVORITE": "添加到收藏",
+    "REMOVE_FAVORITE": "取消收藏",
+    "LOADING": "正在加载名言...",
+    "ERROR": "加载名言失败",
+    "RETRY": "重试",
+    "EMPTY": "没有名言"
+  }
 }
