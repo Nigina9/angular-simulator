@@ -290,6 +290,21 @@
     "COOKING_TIME": "Время приготовления",
     "RATING": "Рейтинг",
     "MINUTES": "мин"
+   }
+  },
+    "QUOTES_PAGE": {
+    "TITLE": "Цитаты",
+    "FAVORITES": "Избранное",
+    "AUTHORS": "Авторы",
+    "FILTER_ALL": "Все",
+    "FILTER_FAVORITES": "Избранное",
+    "RANDOM_BUTTON": "Случайная цитата",
+    "RANDOM_QUOTE": "Случайная цитата",
+    "ADD_FAVORITE": "Добавить в избранное",
+    "REMOVE_FAVORITE": "Убрать из избранного",
+    "LOADING": "Загрузка цитат...",
+    "ERROR": "Не удалось загрузить цитаты",
+    "RETRY": "Повторить",
+    "EMPTY": "Цитат нет"
   }
-}
 }

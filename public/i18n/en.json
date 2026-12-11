@@ -291,5 +291,20 @@
     "RATING": "Rating",
     "MINUTES": "min"
   }
-}
+},
+  "QUOTES_PAGE": {
+    "TITLE": "Quotes",
+    "FAVORITES": "Favorites",
+    "AUTHORS": "Authors",
+    "FILTER_ALL": "All",
+    "FILTER_FAVORITES": "Favorites",
+    "RANDOM_BUTTON": "Random quote",
+    "RANDOM_QUOTE": "Random quote",
+    "ADD_FAVORITE": "Add to favorites",
+    "REMOVE_FAVORITE": "Remove from favorites",
+    "LOADING": "Loading quotes...",
+    "ERROR": "Failed to load quotes",
+    "RETRY": "Retry",
+    "EMPTY": "No quotes"
+  }
 }

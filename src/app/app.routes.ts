@@ -49,6 +49,10 @@ export const routes: Routes = [
         path: 'recipes',
         loadComponent: () => import('./features/recipes/recipes/recipes.component').then((c) => c.RecipesComponent)
       },
+      {
+        path: 'quotes',
+        loadComponent: () => import('./features/quotes/quotes/quotes.component').then((c) => c.QuotesComponent)
+      }
     ]
   },
   {
