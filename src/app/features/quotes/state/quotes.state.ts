@@ -5,5 +5,5 @@ export const initialQuotesState: IQuotesState = {
   quotes: [],
   favorites: [],
   filter: QuotesFilter.ALL,
-  randomQuote: null
+  randomQuote: undefined
 }
